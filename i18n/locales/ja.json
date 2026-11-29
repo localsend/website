@@ -1,168 +1,209 @@
 {
   "home": {
     "seo": {
-      "title": "LocalSend：近くのデバイスとファイルを共有",
-      "description": "LocalSend は、近くのデバイスとファイルを共有できる無料のオープンソース・クロスプラットフォームツールです。"
+      "title": "LocalSend: 近くのデバイスへファイルを共有",
+      "description": "LocalSendは、近くのデバイスへファイルを共有できる、無料・オープンソースのクロスプラットフォームツールです。"
     },
     "hero": {
-      "badge": "主要なすべてのプラットフォームに対応！",
-      "title1": "クラウドなしでファイルを共有。",
-      "title2": "高速、プライベート、オフライン。",
-      "subtitle": "すべての人のためのオープンソース・クロスプラットフォームファイル共有。"
+      "badge": "すべての主要プラットフォームに対応！",
+      "title1": "クラウド不要でファイルを共有。",
+      "title2": "速く、安全に、オフラインで。",
+      "subtitle": "誰もが使える、オープンソースでクロスプラットフォーム対応のファイル共有。"
     },
-    "slogan1": "近くのデバイスとファイルを共有。",
-    "slogan2": "無料、オープンソース、クロスプラットフォーム。",
     "download": "ダウンロード",
-    "web": "Web",
+    "web": "Web版",
+    "search_lang": "言語を検索…",
+    "lang_notfound": "該当する言語が見つかりません",
     "community": "コミュニティ",
     "stats": {
-      "stars": "GitHub スター",
-      "downloads": "ダウンロード数",
+      "stars": "GitHubスター",
+      "downloads": "ダウンロード",
       "contributors": "貢献者",
-      "ads": "広告またはトラッカー"
+      "ads": "広告・トラッカー"
     },
     "testimonials": {
-      "title": "コミュニティから愛されています",
-      "description": "毎日のファイル転送に LocalSend を信頼している数千人のユーザーに参加しましょう。"
+      "title": "コミュニティに愛されています",
+      "description": "日々のファイル転送でLocalSendを信頼している、数多くのユーザーの輪に加わりましょう。"
     },
     "sponsors": {
       "title": "スポンサー",
-      "description": "LocalSend は無料でオープンソース。パートナーとコミュニティのおかげで成り立っています。",
-      "infrastructure": "インフラストラクチャパートナー",
+      "description": "LocalSendは無料・オープンソースであり、パートナーとコミュニティの支援によって成り立っています。",
+      "infrastructure": "インフラパートナー",
       "becomeSponsor": "スポンサーになる",
-      "becomeSponsorDescription": "LocalSend が気に入りましたか？開発を支援し、プロジェクトを支えてください。"
+      "becomeSponsorDescription": "LocalSendを気に入っていただけましたか？開発を支援して、プロジェクトの継続にご協力ください。"
     },
     "features": {
-      "title": "機能",
-      "description": "ローカルネットワークで安全かつ高速にファイル転送するためのすべてを提供します。",
+      "title": "特徴",
+      "description": "ローカルネットワーク上で安全かつ高速にファイルを共有するために必要なすべてが揃っています。",
+      "label": "特徴",
       "decentralized": "分散型",
-      "decentralizedDescription": "中央サーバーなしでファイルを共有。転送は完全に P2P です。",
+      "decentralizedDescription": "中央サーバーなしでファイルを共有できます。ファイル転送は完全にピアツーピア（P2P）で行われます。",
       "crossPlatform": "クロスプラットフォーム",
-      "crossPlatformDescription": "LocalSend は Windows、macOS、Linux、Android、iOS に対応しています。",
+      "crossPlatformDescription": "LocalSendはWindows、macOS、Linux、Android、iOSに対応しています。",
       "free": "無料",
-      "freeDescription": "LocalSend は完全無料。広告なし、追跡なし、隠れた料金なし。",
+      "freeDescription": "LocalSendは無料で利用できます。広告も、トラッキングも、隠れた費用も一切ありません。",
       "openSource": "オープンソース",
-      "openSourceDescription": "ソースコードは公開されています。誰でも貢献できます。",
+      "openSourceDescription": "ソースコードは一般公開されています。誰でもプロジェクトに貢献できます。",
       "secure": "安全",
       "secureDescription": "エンドツーエンド暗号化により、あなたと受信者だけがファイルにアクセスできます。",
-      "easy": "簡単操作",
-      "easyDescription": "登録不要のシンプルな UI。近くのデバイスは自動的に検出されます.",
+      "easy": "使いやすい",
+      "easyDescription": "登録不要でシンプルなユーザーインターフェースを備えています。他のデバイスも自動で検出されます。",
       "noInternet": "インターネット不要",
-      "noInternetDescription": "完全オフラインで動作。データは決してローカルネットワーク外に出ません。",
+      "noInternetDescription": "完全にオフラインで動作します。データがローカルネットワークの外に出ることはありません。",
       "fast": "超高速",
-      "fastDescription": "WiFi の最大速度でファイル転送。帯域制限なし。"
+      "fastDescription": "お使いのWi-Fiネットワークの最大速度でファイルを転送できます。帯域幅の制限もありません。"
     },
     "press": {
       "title": "メディア掲載",
-      "description": "LocalSend がテックメディアでどのように紹介されているかをご覧ください。",
+      "description": "テックメディアでのLocalSendの評価をご覧ください。",
+      "label": "プレス",
       "readArticle": "記事を読む"
     },
     "faq": {
       "title": "よくある質問",
-      "description": "LocalSend に関するすべての情報をまとめました。",
+      "description": "LocalSendについて知っておきたいことをまとめました。",
       "q1": "本当に無料ですか？",
-      "a1": "はい。LocalSend は完全無料・オープンソース。広告なし、追跡なし、隠れた料金なし。",
-      "q2": "インターネット経由で動作しますか？",
-      "a2": "いいえ。LocalSend はローカル WiFi ネットワークを使用します。データは外部に送信されません。",
+      "a1": "はい、LocalSendは100%無料かつオープンソースです。広告も、トラッキングも、隠れた費用も一切ありません。",
+      "q2": "インターネット経由で利用できますか？",
+      "a2": "いいえ。LocalSendはローカルのWi-Fiネットワークを使用してファイルを転送します。データがローカルネットワークの外に出ることはありません。",
       "q3": "安全ですか？",
-      "a3": "はい。すべての転送は HTTPS で暗号化されています。PIN 検証を有効にすることもできます。",
+      "a3": "はい。すべての転送はHTTPSを使用して暗号化されます。セキュリティをさらに強化するために、PIN認証を有効にすることもできます。",
       "q4": "ファイルはどこに保存されますか？",
-      "a4": "デフォルトではダウンロードフォルダですが、設定で変更できます。",
+      "a4": "デフォルトではお使いのデバイスの「ダウンロード」フォルダに保存されますが、設定から変更できます。",
       "q5": "どのプラットフォームに対応していますか？",
-      "a5": "Windows、macOS、Linux、Android、iOS で利用できます。",
-      "q6": "アカウント作成は必要ですか？",
-      "a6": "不要です。アカウントやログインはいりません。インストールしてすぐ使えます。"
+      "a5": "LocalSendはWindows、macOS、Linux、Android、iOSに対応しています。",
+      "q6": "アカウントを作成する必要がありますか？",
+      "a6": "いいえ。LocalSendではアカウントやログインは一切必要ありません。インストールするだけで共有を始められます。"
     },
     "mentioned": "世界中で紹介されています",
-    "get": "LocalSend を入手",
-    "video": "YouTube で LocalSend の紹介動画を見る"
+    "get": "LocalSendを入手",
+    "video": "YouTubeでLocalSendの紹介動画を見る"
   },
   "cta": {
-    "title": "始める準備はできましたか？",
-    "description": "今すぐ LocalSend をダウンロードして、デバイス間で簡単にファイルを共有しましょう。",
+    "title": "今すぐ始めてみませんか？",
+    "description": "今すぐLocalSendをダウンロードして、お持ちのデバイス間で手軽にファイルを共有しましょう。",
     "download": "ダウンロード"
   },
   "download": {
     "seo": {
       "title": "LocalSend - ダウンロード",
-      "description": "LocalSend を Windows、macOS、Linux、Android、iOS 用にダウンロード。"
+      "description": "Windows、macOS、Linux、Android、iOS向けのLocalSendをダウンロードできます。"
     },
     "title": "ダウンロード",
-    "subTitle": "{os} 用ダウンロード",
+    "subTitle": "{os} 向けダウンロード",
     "appStores": "アプリストア",
-    "appStoresDescription": "ほとんどのユーザーにおすすめ。",
+    "appStoresDescription": "ほとんどのユーザーにおすすめです。",
     "binaries": "バイナリ",
-    "binariesDescription": "オフライン利用のためにダウンロード。",
+    "binariesDescription": "オフライン利用向けにダウンロードできます。",
     "packageManagers": "パッケージマネージャー",
-    "packageManagersDescription": "ターミナルからインストール。",
+    "packageManagersDescription": "ターミナルからインストールします。",
     "allReleases": "すべてのリリース",
     "zip": "ZIP",
     "copiedToClipboard": "クリップボードにコピーしました！",
-    "noOptions": "{os} には追加のダウンロードオプションはありません。",
+    "noOptions": "{os} 向けの追加ダウンロードオプションはありません。",
     "scanToInstall": "スキャンしてインストール",
-    "scanDescription": "{os} デバイスでこの QR をスキャンしてダウンロードページを開きます。",
-    "installer": "インストーラ",
+    "scanDescription": "お使いの {os} デバイスでこのQRコードをスキャンすると、ダウンロードページを直接開けます。",
+    "installer": "インストーラー",
     "portable": "ポータブル"
   },
   "community": {
     "seo": {
       "title": "LocalSend - コミュニティ",
-      "description": "ヘルプを得たり、参加したり、LocalSend に貢献しましょう。"
+      "description": "サポートを受けたり、コミュニティに参加してLocalSendに貢献したりできます。"
     },
     "title": "コミュニティ",
-    "getHelp": "ヘルプを得る",
-    "getHelpDescription": "GitHub Discussions で質問または回答を確認できます。",
-    "getInvolved": "参加する",
-    "getInvolvedDescription": "開発者とつながり、プロジェクトに直接貢献できます。",
+    "getHelp": "サポートを受ける",
+    "getHelpDescription": "GitHub Discussionsで質問したり、回答を探したりできます。",
+    "getInvolved": "プロジェクトに参加",
+    "getInvolvedDescription": "開発者と連絡を取り、プロジェクトに直接貢献できます。",
     "discord": "Discord",
-    "discordDescription": "活発な Discord サーバーで開発者と交流し、すぐにサポートを受けられます。",
+    "discordDescription": "活発なサーバーに参加して、開発者とチャットしたり、すぐにサポートを受けたりできます。",
     "reddit": "Reddit",
-    "redditDescription": "ディスカッションに参加し、最新情報を入手。",
-    "issues": "Issue",
-    "issuesDescription": "バグを見つけましたか？Issue トラッカーを確認してください。",
-    "pullRequests": "Pull Request",
-    "prDescription": "コードで貢献する準備ができていますか？PR を作成しましょう。",
+    "redditDescription": "ディスカッションに参加して、最新のお知らせをチェックできます。",
+    "issues": "Issues",
+    "issuesDescription": "バグを見つけましたか？Issueトラッカーを確認してみてください。",
+    "pullRequests": "Pull Requests",
+    "prDescription": "コードで貢献する準備はできましたか？PR（プルリクエスト）を作成してください。",
     "contribute": "貢献する",
-    "contributeDescription": "LocalSend をさらに良くする手助けをしてください。",
-    "languageSpecific": "言語別ディスカッションに参加。"
+    "contributeDescription": "LocalSendの改善にご協力ください。",
+    "languageSpecific": "言語ごとのディスカッションに参加できます。"
   },
   "contact": {
     "seo": {
       "title": "お問い合わせ - LocalSend",
-      "description": "チームまたはコミュニティにお問い合わせください。"
+      "description": "開発チームやコミュニティまでご連絡ください。"
     },
     "title": "お問い合わせ",
-    "description": "チームまたはコミュニティにお問い合わせ。",
-    "bugReport": "バグ報告",
-    "bugReportDescription": "問題を見つけましたか？GitHub Issues で報告してください。修正します。",
-    "openIssues": "GitHub Issues を開く",
-    "email": "メールを送る",
-    "emailDescription": "一般的な質問、協力依頼、または個人的なお問い合わせに。"
+    "description": "開発チームやコミュニティまでご連絡ください。",
+    "bugReport": "バグの報告",
+    "bugReportDescription": "不具合を見つけましたか？追跡して修正できるよう、GitHub Issuesページからご報告ください。",
+    "openIssues": "GitHub Issuesを開く",
+    "email": "メールでのお問い合わせ",
+    "emailDescription": "一般的なお問い合わせ、パートナーシップのご相談、その他個別のご用件にご利用いただけます。"
+  },
+  "donate": {
+    "seo": {
+      "title": "寄付 - LocalSend",
+      "description": "LocalSendの開発をご支援ください。"
+    },
+    "title": "LocalSendを支援",
+    "description": "LocalSendは無料でオープンソースです。皆様のご支援が開発の継続につながります。",
+    "githubSponsors": "GitHub Sponsors",
+    "githubSponsorsDescription": "GitHub Sponsorsを通じて、継続的または1回限りの寄付でLocalSendを支援できます。",
+    "becomeSponsor": "スポンサーになる",
+    "inApp": "アプリ内で寄付",
+    "inAppDescription": "モバイルアプリから直接LocalSendを支援することもできます！設定を開いて「寄付」をタップしてください。",
+    "contribute": "コードで貢献",
+    "contributeDescription": "開発に直接参加しませんか？GitHubでのプロジェクトへの貢献をいつでも歓迎しています。",
+    "openGithub": "GitHubで開く"
   },
   "news": {
     "title": "ニュース",
-    "showAll": "すべてのニュースを見る"
+    "showAll": "すべてのニュースを表示"
   },
   "footer": {
-    "description": "インターネットなしで近くのデバイスとファイル共有。オープンソース、クロスプラットフォーム、無料。",
-    "underlicense": "ライセンス：",
+    "description": "インターネットなしで近くのデバイスへファイルを共有。オープンソース、クロスプラットフォーム、無料で利用できます。",
+    "underlicense": "ライセンス:",
     "license": "Apache License 2.0",
     "github": "GitHub",
     "discord": "Discord",
     "reddit": "Reddit",
     "merch": "グッズ",
     "privacy": "プライバシー",
+    "codeSigningPolicy": "コード署名ポリシー",
     "terms": "利用規約",
-    "imprint": "インプリント",
+    "imprint": "運営者情報",
     "contact": "お問い合わせ",
-    "product": "製品",
+    "donate": "寄付",
+    "product": "プロダクト",
     "community": "コミュニティ",
-    "legal": "法務",
+    "legal": "法的情報",
     "download": "ダウンロード",
-    "webapp": "Web アプリ"
+    "webapp": "Webアプリ",
+    "changelog": "更新履歴",
+    "design_by": "Webサイトデザイン:"
+  },
+  "changelog": {
+    "seo": {
+      "title": "LocalSend - 更新履歴",
+      "description": "LocalSendの全バージョンにおけるアップデート、新機能、修正内容を確認できます。"
+    },
+    "title": "更新履歴",
+    "description": "全バージョンのアップデート、新機能、修正内容を確認できます。",
+    "searchPlaceholder": "変更内容を検索…",
+    "all": "すべて",
+    "features": "新機能",
+    "fixes": "修正",
+    "i18nFilter": "翻訳",
+    "change": "件の変更",
+    "changes": "件の変更",
+    "upcoming": "次期リリース",
+    "noResults": "検索条件に一致する変更内容は見つかりませんでした。",
+    "errorLoading": "更新履歴を読み込めませんでした。",
+    "viewOnGithub": "GitHubですべての更新履歴を見る"
   },
   "homepageButton": "ホームページ",
-  "improveWebsite": "このサイトを改善",
+  "improveWebsite": "このWebサイトを改善する",
   "navigation": {
     "downloads": "ダウンロード",
     "community": "コミュニティ",
@@ -170,12 +211,12 @@
   },
   "howItWorks": {
     "title": "使い方",
-    "description": "設定不要。インストールしてすぐ共有開始。",
+    "description": "設定は一切不要です。インストールするだけで、すぐに共有を始められます。",
     "step1Title": "インストールして開く",
-    "step1Desc": "すべてのデバイスに LocalSend をインストール。アカウント不要、ログイン不要、サーバー不要。",
+    "step1Desc": "すべてのデバイスにLocalSendをダウンロードします。アカウントも、ログインも、サーバーも不要です。",
     "step2Title": "ファイルを選択",
-    "step2Desc": "写真、動画、ドキュメント、テキストを選択。すべてのファイル形式に対応。",
+    "step2Desc": "写真、動画、ドキュメント、テキストなどを選択します。あらゆるファイル形式に対応しています。",
     "step3Title": "タップして送信",
-    "step3Desc": "近くのデバイスをタップ。ローカルネットワークで即座に転送されます。"
+    "step3Desc": "近くのデバイスをタップします。ローカルネットワーク経由で即座に転送されます。"
   }
 }
