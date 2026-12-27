@@ -237,7 +237,7 @@ export default defineNuxtConfig({
       },
       {
         code: "mal-IN",
-        language: "mal-IN",
+        language: "ml-IN",
         file: "mal-IN.json",
         name: "മലയാളം",
         englishName: "Malayalam",
