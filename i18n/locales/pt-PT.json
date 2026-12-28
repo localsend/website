@@ -14,6 +14,8 @@
     "slogan2": "Gratuito, código aberto e multiplataforma.",
     "download": "Transferir",
     "web": "Web",
+    "search_lang": "Pesquisar idioma...",
+    "lang_notfound": "Nenhum idioma encontrado",
     "community": "Comunidade",
     "stats": {
       "stars": "Estrelas no GitHub",
@@ -35,6 +37,7 @@
     "features": {
       "title": "Funcionalidades",
       "description": "Tudo o que precisa para partilhar ficheiros de forma rápida e segura na sua rede local.",
+      "label": "Funcionalidades",
       "decentralized": "Descentralizado",
       "decentralizedDescription": "Partilhe ficheiros sem um servidor central. As transferências são totalmente peer-to-peer.",
       "crossPlatform": "Multiplataforma",
@@ -44,7 +47,7 @@
       "openSource": "Código aberto",
       "openSourceDescription": "O código-fonte é público. Qualquer pessoa pode contribuir.",
       "secure": "Seguro",
-      "secureDescription": "A encriptação ponto-a-ponto garante que apenas você e o destinatário podem aceder aos ficheiros.",
+      "secureDescription": "A encriptação ponto-a-ponto garante que apenas o remetente e o destinatário podem aceder aos ficheiros.",
       "easy": "Fácil de usar",
       "easyDescription": "Interface simples e sem necessidade de registo. Os dispositivos próximos são detetados automaticamente.",
       "noInternet": "Sem internet",
@@ -55,6 +58,7 @@
     "press": {
       "title": "Na imprensa",
       "description": "Veja o que a imprensa tecnológica diz sobre o LocalSend.",
+      "label": "Imprensa",
       "readArticle": "Ler artigo"
     },
     "faq": {
@@ -139,6 +143,22 @@
     "email": "Enviar e-mail",
     "emailDescription": "Para questões gerais, parcerias ou mensagens privadas."
   },
+  "donate": {
+    "seo": {
+      "title": "Doar - LocalSend",
+      "description": "Apoie o desenvolvimento do LocalSend."
+    },
+    "title": "Apoie o LocalSend",
+    "description": "O LocalSend é gratuito e de código aberto. O seu apoio ajuda a manter o desenvolvimento.",
+    "githubSponsors": "GitHub Sponsors",
+    "githubSponsorsDescription": "Apoie o LocalSend com um donativo mensal ou único através do GitHub Sponsors.",
+    "becomeSponsor": "Tornar-se patrocinador",
+    "inApp": "Doar na aplicação",
+    "inAppDescription": "Também pode apoiar o LocalSend diretamente na aplicação móvel! Abra as definições e toque na opção de donativo.",
+    "contribute": "Contribuir com código",
+    "contributeDescription": "Prefere ajudar diretamente? As contribuições para o projeto são sempre bem-vindas no GitHub.",
+    "openGithub": "Abrir no GitHub"
+  },
   "news": {
     "title": "Notícias",
     "showAll": "Ver todas as notícias"
@@ -155,11 +175,33 @@
     "terms": "Termos",
     "imprint": "Informações legais",
     "contact": "Contacto",
+    "donate": "Doar",
     "product": "Produto",
     "community": "Comunidade",
     "legal": "Legal",
     "download": "Transferir",
-    "webapp": "Aplicação Web"
+    "webapp": "Aplicação Web",
+    "changelog": "Registo de alterações",
+    "design_by": "Site desenhado por"
+  },
+  "changelog": {
+    "seo": {
+      "title": "LocalSend - Registo de alterações",
+      "description": "Acompanhe todas as atualizações, funcionalidades e correções de todas as versões do LocalSend."
+    },
+    "title": "Registo de alterações",
+    "description": "Acompanhe todas as atualizações, funcionalidades e correções de todas as versões.",
+    "searchPlaceholder": "Pesquisar alterações...",
+    "all": "Todas",
+    "features": "Funcionalidades",
+    "fixes": "Correções",
+    "i18nFilter": "i18n",
+    "change": "alteração",
+    "changes": "alterações",
+    "upcoming": "Em breve",
+    "noResults": "Não foram encontradas alterações para a sua pesquisa.",
+    "errorLoading": "Não foi possível carregar o registo de alterações.",
+    "viewOnGithub": "Ver o registo de alterações completo no GitHub"
   },
   "homepageButton": "Página inicial",
   "improveWebsite": "Melhorar este site",
